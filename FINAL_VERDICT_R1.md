@@ -1,0 +1,3 @@
+# P110 Gemini R1 2026-12-26 https://gemini.google.com/app/ea8f31b73020755d Neon High
+FINAL_VERDICT: REVISE
+Blocking: (1) domain estimator wrong: frame-weighted sum Nh/N phat 27.2/24.8 -> HT ratio eligible 136/507=26.8 pilot 77/319=24.1, Taylor variance FPC 1-nh/Nh=0.92. (2) Manski eligible scale [136/508,137/508] alongside n_raw; unweighted+Wilson in paper; LOO estimator labelled; frozen sensitivities ex-A3-subpath-only + excluding top scope cluster or addendum; recent timestamp missing count. (3) paper LaTeX rendering defects, appendix dict dump, k/n %, limitations module-sync + monorepo cluster split, CLI vs publint increment honesty. (4) R2 pack flat readable core/cli/analyze/collect/manual audit full notes/test logs (zip unreadable, records truncated).

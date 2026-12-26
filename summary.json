@@ -1,0 +1,212 @@
+{
+  "n_raw": 1200,
+  "buckets": {
+    "no_exports": 574,
+    "eligible": 507,
+    "no_bundled_types": 41,
+    "types_only": 45,
+    "deprecated": 7,
+    "no_stable_latest": 25,
+    "oversize": 1
+  },
+  "eligible": 507,
+  "track_a_k": 136,
+  "unweighted": 0.2682445759368836,
+  "wilson": [
+    0.23152754321321004,
+    0.3084472748125733
+  ],
+  "estimator": "HT domain ratio, Taylor-linearised stratified SRSWOR variance, FPC 1-nh/Nh",
+  "weighted": 0.2682445759368836,
+  "weighted_se": 0.01884122418959894,
+  "weighted_ci": [
+    0.2313157765252697,
+    0.30517337534849753
+  ],
+  "ht_eligible_total": 6337.5,
+  "ht_track_a_total": 1700.0,
+  "pos_clusters": 101,
+  "clusters": 318,
+  "loo_estimator": "HT domain ratio recomputed excluding each publisher/scope cluster in turn (all clusters)",
+  "loo_min": 0.25862376019432576,
+  "loo_max": 0.27943332917318786,
+  "loo_unweighted_min": 0.25851703406813625,
+  "loo_unweighted_max": 0.27983539094650206,
+  "manski_sampled_scale": [
+    0.11333333333333333,
+    0.11416666666666667
+  ],
+  "manski_eligible_scale": [
+    0.2677165354330709,
+    0.26968503937007876
+  ],
+  "manski_unknown": 1,
+  "fetch_oversize_rate": 0.0008333333333333334,
+  "manski": [
+    0.2677165354330709,
+    0.26968503937007876
+  ],
+  "a1": {
+    "k": 12,
+    "rate": 0.023668639053254437,
+    "ht_rate": 0.023668639053254437,
+    "ht_ci": [
+      0.011009643431143508,
+      0.036327634675365365
+    ]
+  },
+  "a2": {
+    "k": 99,
+    "rate": 0.1952662721893491,
+    "ht_rate": 0.1952662721893491,
+    "ht_ci": [
+      0.16219558113254104,
+      0.22833696324615718
+    ]
+  },
+  "a3": {
+    "k": 38,
+    "rate": 0.07495069033530571,
+    "ht_rate": 0.07495069033530571,
+    "ht_ci": [
+      0.052980768602530336,
+      0.09692061206808109
+    ]
+  },
+  "a4": {
+    "k": 2,
+    "rate": 0.0039447731755424065,
+    "ht_rate": 0.0039447731755424065,
+    "ht_ci": [
+      -0.0012893224304136395,
+      0.009178868781498453
+    ]
+  },
+  "root_only": {
+    "k": 109,
+    "unweighted": 0.21499013806706113,
+    "ht_rate": 0.21499013806706113,
+    "ht_ci": [
+      0.18077184021779674,
+      0.24920843591632552
+    ]
+  },
+  "ex_a4": {
+    "k": 135,
+    "unweighted": 0.26627218934911245,
+    "ht_rate": 0.26627218934911245,
+    "ht_ci": [
+      0.22942515800485327,
+      0.3031192206933716
+    ]
+  },
+  "ex_a3": {
+    "k": 112,
+    "unweighted": 0.22090729783037474,
+    "ht_rate": 0.22090729783037474,
+    "ht_ci": [
+      0.18634719570875097,
+      0.2554673999519985
+    ]
+  },
+  "a3_subpath_only_k": 18,
+  "ex_a3_subpath_only": {
+    "k": 118,
+    "unweighted": 0.23274161735700197,
+    "ht_rate": 0.23274161735700197,
+    "ht_ci": [
+      0.1975299330848469,
+      0.26795330162915704
+    ]
+  },
+  "ex_top_eligible_cluster": {
+    "cluster": "sindresorhus",
+    "cluster_eligible": 21,
+    "cluster_k": 0,
+    "k": 136,
+    "n": 486,
+    "unweighted": 0.27983539094650206,
+    "ht_rate": 0.27943332917318786,
+    "ht_ci": [
+      0.24121012185907767,
+      0.317656536487298
+    ]
+  },
+  "ex_top_positive_cluster": {
+    "cluster": "@storybook",
+    "cluster_eligible": 8,
+    "cluster_k": 7,
+    "k": 129,
+    "n": 499,
+    "unweighted": 0.25851703406813625,
+    "ht_rate": 0.25862376019432576,
+    "ht_ci": [
+      0.22180742698577313,
+      0.29544009340287836
+    ]
+  },
+  "root_only_k": 109,
+  "ex_a4_k": 135,
+  "ex_a3_k": 112,
+  "strata": [
+    {
+      "range": [
+        1,
+        200
+      ],
+      "Nh": 200,
+      "nh": 16,
+      "eligible": 8,
+      "k": 0,
+      "rate": 0.0
+    },
+    {
+      "range": [
+        201,
+        1500
+      ],
+      "Nh": 1300,
+      "nh": 104,
+      "eligible": 50,
+      "k": 13,
+      "rate": 0.26
+    },
+    {
+      "range": [
+        1501,
+        5000
+      ],
+      "Nh": 3500,
+      "nh": 280,
+      "eligible": 132,
+      "k": 28,
+      "rate": 0.21212121212121213
+    },
+    {
+      "range": [
+        5001,
+        15000
+      ],
+      "Nh": 10000,
+      "nh": 800,
+      "eligible": 317,
+      "k": 95,
+      "rate": 0.2996845425867508
+    }
+  ],
+  "recent_subset": {
+    "n": 460,
+    "k": 117,
+    "rate": 0.2543478260869565,
+    "eligible": 507,
+    "dated": 507,
+    "missing_timestamp": 0,
+    "missing_names": []
+  },
+  "audit_main": "80/80 classification, 79/80 exact mechanism flags (geospatial A3 wording, see SPEC addendum)",
+  "audit_pilot": "20/20",
+  "calibration": "20/20",
+  "seed_main": 110202699,
+  "seed_pilot": 110202601,
+  "r2_note": "Headline corrected R2: HT domain ratio 26.8% (R1 frame-share weighting 27.2% was wrong); pilot 24.1% (R1 24.8%)."
+}

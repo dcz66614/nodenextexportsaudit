@@ -1,0 +1,217 @@
+{
+  "n_raw": 681,
+  "buckets": {
+    "eligible": 319,
+    "no_exports": 294,
+    "types_only": 22,
+    "no_bundled_types": 24,
+    "no_stable_latest": 16,
+    "deprecated": 6
+  },
+  "eligible": 319,
+  "track_a_k": 77,
+  "unweighted": 0.2413793103448276,
+  "wilson": [
+    0.19767616167019506,
+    0.2912372869064444
+  ],
+  "estimator": "HT domain ratio, Taylor-linearised stratified SRSWOR variance, FPC 1-nh/Nh",
+  "weighted": 0.2413490703977874,
+  "weighted_se": 0.02330371608393668,
+  "weighted_ci": [
+    0.19567378687327153,
+    0.2870243539223033
+  ],
+  "ht_eligible_total": 7027.094632024833,
+  "ht_track_a_total": 1695.9827570364755,
+  "pos_clusters": 62,
+  "clusters": 213,
+  "loo_estimator": "HT domain ratio recomputed excluding each publisher/scope cluster in turn (all clusters)",
+  "loo_min": 0.2302440289382314,
+  "loo_max": 0.25457795001648814,
+  "loo_unweighted_min": 0.23003194888178913,
+  "loo_unweighted_max": 0.25412541254125415,
+  "manski_sampled_scale": [
+    0.1130690161527166,
+    0.1130690161527166
+  ],
+  "manski_eligible_scale": [
+    0.2413793103448276,
+    0.2413793103448276
+  ],
+  "manski_unknown": 0,
+  "fetch_oversize_rate": 0.0,
+  "manski": [
+    0.2413793103448276,
+    0.2413793103448276
+  ],
+  "a1": {
+    "k": 9,
+    "rate": 0.02821316614420063,
+    "ht_rate": 0.028210504603014504,
+    "ht_ci": [
+      0.01052205926702414,
+      0.04589894993900487
+    ]
+  },
+  "a2": {
+    "k": 56,
+    "rate": 0.1755485893416928,
+    "ht_rate": 0.1755333540347213,
+    "ht_ci": [
+      0.13483717723848138,
+      0.21622953083096125
+    ]
+  },
+  "a3": {
+    "k": 22,
+    "rate": 0.06896551724137931,
+    "ht_rate": 0.06894627410657324,
+    "ht_ci": [
+      0.04177533826397407,
+      0.09611720994917242
+    ]
+  },
+  "a4": {
+    "k": 1,
+    "rate": 0.003134796238244514,
+    "ht_rate": 0.0031345005114460558,
+    "ht_ci": [
+      -0.0028622101549077303,
+      0.009131211177799841
+    ]
+  },
+  "root_only": {
+    "k": 66,
+    "unweighted": 0.20689655172413793,
+    "ht_rate": 0.20687638776521242,
+    "ht_ci": [
+      0.16366470471169692,
+      0.2500880708187279
+    ]
+  },
+  "ex_a4": {
+    "k": 76,
+    "unweighted": 0.23824451410658307,
+    "ht_rate": 0.23821456988634138,
+    "ht_ci": [
+      0.19272889397733797,
+      0.28370024579534475
+    ]
+  },
+  "ex_a3": {
+    "k": 66,
+    "unweighted": 0.20689655172413793,
+    "ht_rate": 0.20687835914918187,
+    "ht_ci": [
+      0.1636983153997727,
+      0.25005840289859105
+    ]
+  },
+  "a3_subpath_only_k": 9,
+  "ex_a3_subpath_only": {
+    "k": 68,
+    "unweighted": 0.21316614420062696,
+    "ht_rate": 0.21314538878810452,
+    "ht_ci": [
+      0.16949119607892857,
+      0.25679958149728044
+    ]
+  },
+  "ex_top_eligible_cluster": {
+    "cluster": "sindresorhus",
+    "cluster_eligible": 16,
+    "cluster_k": 0,
+    "k": 77,
+    "n": 303,
+    "unweighted": 0.25412541254125415,
+    "ht_rate": 0.25457795001648814,
+    "ht_ci": [
+      0.2059285256991724,
+      0.30322737433380387
+    ]
+  },
+  "ex_top_positive_cluster": {
+    "cluster": "@storybook",
+    "cluster_eligible": 6,
+    "cluster_k": 5,
+    "k": 72,
+    "n": 313,
+    "unweighted": 0.23003194888178913,
+    "ht_rate": 0.2302440289382314,
+    "ht_ci": [
+      0.18481571656800674,
+      0.2756723413084561
+    ]
+  },
+  "root_only_k": 66,
+  "ex_a4_k": 76,
+  "ex_a3_k": 66,
+  "strata": [
+    {
+      "range": [
+        1,
+        200
+      ],
+      "Nh": 200,
+      "nh": 9,
+      "eligible": 8,
+      "k": 1,
+      "rate": 0.125
+    },
+    {
+      "range": [
+        201,
+        1500
+      ],
+      "Nh": 1300,
+      "nh": 59,
+      "eligible": 33,
+      "k": 2,
+      "rate": 0.06060606060606061
+    },
+    {
+      "range": [
+        1501,
+        5000
+      ],
+      "Nh": 3500,
+      "nh": 159,
+      "eligible": 83,
+      "k": 19,
+      "rate": 0.2289156626506024
+    },
+    {
+      "range": [
+        5001,
+        15000
+      ],
+      "Nh": 10000,
+      "nh": 454,
+      "eligible": 195,
+      "k": 55,
+      "rate": 0.28205128205128205
+    }
+  ],
+  "recent_subset": {
+    "n": 294,
+    "k": 70,
+    "rate": 0.23809523809523808,
+    "eligible": 319,
+    "dated": 319,
+    "missing_timestamp": 0,
+    "missing_names": []
+  },
+  "audit": "20/20",
+  "gates_pass": true,
+  "seed": 110202601,
+  "gates": {
+    "eligible>=240": true,
+    "fetch_oversize<=8%": true,
+    "ht_A>=10%": true,
+    "ci_lower>=6%": true,
+    "pos_clusters>=25": true,
+    "loo_min>=8%": true,
+    "recent>=10%": true
+  }
+}
